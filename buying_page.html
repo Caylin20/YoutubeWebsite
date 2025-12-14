@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales</title>
+
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background: linear-gradient(135deg, #f3e9dc, #e7d3b3);
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .action-card{
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 15px;
+            width: 400px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .action-card:hover{
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        h2{
+            color: #3b2208;
+            font-weight: 650;
+            margin-bottom: 15px;
+        }
+        h3{
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        button{
+            background-color: rgb(0, 117, 19);
+            color: azure;
+            padding: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid #000000;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease-in-out, transform, 0.2s ease-in-out;
+        }
+
+    
+
+        button:hover{
+            background-color: rgb(1, 54, 16);
+            transform: translateY(-2px);
+        }
+        
+        .product-image{
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+            margin: 0 auto 20px;
+            object-fit: cover;
+
+            transition: transform 0.3s ease;
+        }
+
+        .product-image:hover{
+            transform: scale(1.1);
+        }
+
+        .price{
+            font-size: 14px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 10px;
+        }
+
+    </style>
+
+  </head>
+
+  <body>
+    <div class="action-card">
+
+        <h2>Action for item below</h2>
+
+        <img src="knife.jpg" alt="Knife" class="product-image">
+        <p class="Price">R899.99</p>
+
+        <h3>Choose an option below</h3>
+
+        <form>
+            <button type="submit" class="cart">Add to cart</form>
+            <button type="submit" class="buy">Buy now</form>
+        </form>
+    </div>
+  </body>
+</html>
